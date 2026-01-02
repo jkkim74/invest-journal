@@ -43,3 +43,10 @@ app.*.map.json
 /android/app/debug
 /android/app/profile
 /android/app/release
+
+# ✅ CRITICAL: Signing keys and sensitive files (DO NOT COMMIT!)
+*.jks
+*.keystore
+key.properties
+google-services.json
+firebase-adminsdk*.json
